@@ -1,0 +1,67 @@
+             Just Use This As Reference
+Task
+
+Your task is to critically analyse the literature with an emphasts on the current threat landscape (CTL). The CTL, identifies the cucreatives, major tend Phreats, threat actors and attack techniques and it changes on an annual basis. On this assigment you need to focus on CTL for 2020, so please make s from 2026 or late (Le., last months) of 2025. Any analysis based on resources that prodate this time period, will receive zero marks.
+
+Based on your analysis of the CTL for 2026, are asked to: i) produce an Attack Tree against an Micro or Small company of your choosing (see size de Chittes single-market-econ Leulames/sme-fundamentals/sme-definition ent.) and provide recommendations on how to protect against one.of. modeled
+
+In summary, for the completion of this task you need to complete the following steps
+
+a) Select a fictional organisation (micro or small) and provide your assumptions about the company.
+
+b) Create an attack tree that matches the assumptions that you defined as well as its relevant to CTL
+
+c). Critically analyse and evaluate these attacks and select and justify one of them as the most prominent. Upon this selection critically analyse the differer allow you to mitigate this attack.
+
+Please refer to the template answer below for information on how to structure your answer and details about the expected content that you need to a
+
+To provide a convincing report you must include a number of references to academic literature or industrial best practices to model the organisation's CT recommendations on how to secure the organisation against the attack of your choosing. In particular, am you are expected to have cited at least mentioned before, these sources must be recent, otherwise you are not describing the current threat landscape but the landscape of the past and will recel
+
+If you fall to provide references using a referencing style, such as Harvard, your work will be marked as superficial and it is unlikely to obtain a press grade
+Current Threat Landscape 2026 Report.
+
+
+Section-A
+Organisation: Growcart Ltd(Fictional)
+Growcart Ltd is a UK based small e-commerce company with 10 employees working in a cloud-first environment. 
+The company provides online retail services, it enables customers to browse their products, 
+create accounts and complete digital transactions processed through secure third-party Software-as-a-Service (SaaS) payment gateway platforms.
+As part of its operations, GrowCart processes and stores customer personally identifiable information(PII), 
+including contact details and purchase records. Internal business activities and remote collaboration are support through Microsoft365 and cloud services through Microsoft Azure.
+
+From the perspective of security, the organisation has various limitations. In the company they does not have any dedicated Security Operation Centre(SOC),
+that provides limited phishing-awareness training to employees, and it relies on standard endpoint detection and response(EDR) tools. 
+This creates visibility and monitoring gaps particularly in cloud and identity-based environments.
+
+According to the 2025-26 Current Threat Landscape(CTL) the biggest cyber threats for small companies are AI-driven phishing, Identity theft, Ransomware.
+The attacker are using AI tools to create realistic phishing emails,
+where these emails looks professional, have no spelling mistakes, may look like they sent by the company executive’s and ask employees to log in or share the information.
+These attacker’s instead of just stealing a password now they steal login tokens (OAuth tokens) and hijacking active sessions even if we change the password they still stay inside the account.
+So small business like GrowCart are easier targets because they don’t have strong monitoring and identity protection systems. 
+
+Attack Tree(Try to build your own attack tree based on section-A & section-B "use draw.io").
+
+Section-B (Attack Selection and Remediation)
+In GrowCart the biggest threat is risk model which is AI-generated phishing leading to OAuth token theft. 
+This attack is very likely to use in 2026 CTL in advanced artificial intelligence tools where attackers creates convincing fake emails to trick employees.
+Where older phishing emails that often contained spelling mistakes or looks suspicious, 
+modern AI-generated messages are professional and personalized attackers using employee names, roles and send thousands of emails very quickly,
+because employees may trust the email and click the link, if they enters their details then the attacker steals login credentials or digital access key or hijacking the active session. 
+This allow attacker to enter into the company’s cloud systems and it does not require password.
+If attackers takes control an employee’s identity and gain access customer personal data,
+changes payment data and enters into other cloud systems and finally deploy ransomware and locks company services which can cause financial loss.
+Small business like Growcart are more vulnerable most of the SME’s does not use strong phishing resistant multi-factor authentication
+and also doesn’t have strong identity monitoring because SMEs not have full-time security team so the attackers easily get gained the access.
+Recommended Remediation Controls:
+1. Phishing-resistant Multi-Factor Authentication (FIDO2 hardware keys)
+2. Conditional polices User logging from a trusted devices like location, secure device if any                                        
+    suspicious activity is noted then access is blocked.
+3. Disabling the legacy authentication protocols.
+4. Zero trust identity and monitoring constantly user behavioural activities.
+5. Detecting fake AI-phishing emails before it reaches employees and educating them how to    
+    recognize fake mails.
+6. Immutable offline backups and tested incident response plans this helps to recover the  
+    company data quickly.
+
+References
+I'm not providing any references here!
